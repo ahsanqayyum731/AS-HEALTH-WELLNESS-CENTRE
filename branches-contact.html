@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lahore Branches & Appointment Booking — AS Health & Wellness Centre</title>
+  <meta name="description" content="Book your session at AS Health & Wellness Centre in Gulberg III or DHA Phase 5, Lahore. Certified Hijama cupping, spinal physiotherapy, and German homeopathy under Dr. Abrar." />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-mark">
+          <span class="mark-initials">AS</span>
+        </div>
+        <div class="brand-text-wrapper">
+          <span class="brand-text">AS <span class="brand-sub">HEALTH & WELLNESS</span></span>
+          <span class="brand-tagline">HIJAMA • CUPPING • PHYSIO • HOMEOPATHY</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <div class="drawer-header">
+          <span class="drawer-title">AS HEALTH & WELLNESS CENTRE</span>
+          <button class="drawer-close" id="drawer-close" aria-label="Close menu">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="sunnah-hijama.html" class="nav-link">Sunnah Hijama</a>
+        <a href="physiotherapy.html" class="nav-link">Physiotherapy</a>
+        <a href="homeopathy.html" class="nav-link">Homeopathy</a>
+        <a href="packages-reviews.html" class="nav-link">Packages & Reviews</a>
+        <a href="branches-contact.html" class="nav-link active">Branches & Contact</a>
+        <a href="branches-contact.html#booking" class="btn btn-primary btn-full drawer-cta-btn">
+          <span>Book Appointment (Lahore)</span>
+          <i data-lucide="calendar"></i>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="branches-contact.html#booking" class="btn btn-primary nav-cta">
+          <span>Book Appointment</span>
+          <i data-lucide="calendar" class="btn-icon"></i>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+          <i data-lucide="menu" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SUB-PAGE HERO HEADER -->
+  <section class="page-hero hero-branches">
+    <div class="page-hero-container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <i data-lucide="chevron-right"></i> <span>Lahore Branches & Booking</span>
+      </div>
+      <span class="section-subtitle">CONVENIENT LOCATIONS IN LAHORE</span>
+      <h1 class="page-title">Gulberg III & DHA Phase 5 <span class="accent-text">Branches</span></h1>
+      <p class="page-subheading">Visit our luxury clinical sanctuaries located centrally in Gulberg III and DHA Phase 5, Lahore.</p>
+    </div>
+  </section>
+
+  <!-- LAHORE LOCATIONS SECTION -->
+  <section class="locations-section" id="locations">
+    <div class="section-container">
+      <div class="locations-grid">
+        <!-- Branch 1 -->
+        <div class="location-card">
+          <span class="loc-badge">FLAGSHIP CLINIC</span>
+          <h3>Gulberg III Sanctuary</h3>
+          <p class="loc-address"><i data-lucide="map-pin"></i> 42-C2, Main Boulevard, Gulberg III, Lahore</p>
+          <ul class="loc-details">
+            <li><i data-lucide="clock"></i> Monday – Saturday: 10:00 AM – 9:00 PM</li>
+            <li><i data-lucide="phone"></i> Direct Line: +92 42 3578 9012</li>
+            <li><i data-lucide="user"></i> Male & Female Certified Care Staff</li>
+            <li><i data-lucide="shield-check"></i> Private Executive Treatment Suites</li>
+          </ul>
+          <a href="#booking" class="btn btn-secondary btn-full">
+            <span>Book at Gulberg III</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Branch 2 -->
+        <div class="location-card">
+          <span class="loc-badge">DHA BRANCH</span>
+          <h3>DHA Phase 5 Center</h3>
+          <p class="loc-address"><i data-lucide="map-pin"></i> Building 18, Commercial Plaza, Sector J, DHA Phase 5, Lahore</p>
+          <ul class="loc-details">
+            <li><i data-lucide="clock"></i> Monday – Saturday: 11:00 AM – 9:00 PM</li>
+            <li><i data-lucide="phone"></i> Direct Line: +92 42 3589 1122</li>
+            <li><i data-lucide="user"></i> Male & Female Certified Care Staff</li>
+            <li><i data-lucide="shield-check"></i> Dedicated Spinal Traction Suite</li>
+          </ul>
+          <a href="#booking" class="btn btn-secondary btn-full">
+            <span>Book at DHA Phase 5</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT BOOKING SECTION -->
+  <section class="section" id="booking">
+    <div class="section-container">
+      <div class="booking-wrapper">
+        <div class="booking-info">
+          <span class="section-subtitle">RESERVE YOUR APPOINTMENT</span>
+          <h2 class="section-title">Schedule Your <span class="accent-text">Session Today</span></h2>
+          <p>Book your consultation or therapy session with Dr. Abrar (DPT, DHMS). Our patient coordinator will confirm your exact slot within 15 minutes.</p>
+
+          <div class="contact-quick-list">
+            <div class="c-quick-item">
+              <i data-lucide="check-circle-2"></i>
+              <div>
+                <strong style="color: var(--accent-gold-light);">Zero Wait Guarantee</strong>
+                <p style="font-size: 0.88rem;">Scheduled appointments start on time without reception delays.</p>
+              </div>
+            </div>
+            <div class="c-quick-item">
+              <i data-lucide="check-circle-2"></i>
+              <div>
+                <strong style="color: var(--accent-gold-light);">Sterile & Disposable</strong>
+                <p style="font-size: 0.88rem;">100% single-use medical disposables opened in front of you.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/923001234567" target="_blank" class="btn btn-whatsapp btn-full">
+            <i data-lucide="message-square"></i> Instant WhatsApp Booking (+92 300 1234567)
+          </a>
+        </div>
+
+        <div class="booking-form-card">
+          <h3 class="form-title">Online Appointment Request</h3>
+          <form id="appointment-form">
+            <div class="form-group">
+              <label>Full Patient Name</label>
+              <input type="text" id="full-name" placeholder="e.g., Hamza Ali" required />
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Phone / WhatsApp Number</label>
+                <input type="tel" id="phone-number" placeholder="e.g., 0300 1234567" required />
+              </div>
+              <div class="form-group">
+                <label>Preferred Lahore Branch</label>
+                <select id="branch-select" required>
+                  <option value="Gulberg III Branch">Gulberg III (Main Blvd)</option>
+                  <option value="DHA Phase 5 Branch">DHA Phase 5 (CCA Block)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Desired Treatment Service</label>
+                <select id="treatment-select" required>
+                  <option value="Sunnah Hijama Session">Sunnah Hijama Session (Rs. 4,500)</option>
+                  <option value="Spinal Rehab & Physio">Spinal Rehab & Physio (Rs. 5,500)</option>
+                  <option value="Homeopathy Consultation">Homeopathy Consultation (Rs. 3,500)</option>
+                  <option value="Integrative Master Protocol">Integrative Master Protocol (Rs. 8,500)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Preferred Date</label>
+                <input type="date" id="pref-date" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Notes / Symptoms (Optional)</label>
+              <textarea id="patient-notes" rows="3" placeholder="Describe back pain, sciatica, migraine, or preferred Sunnah date..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" style="margin-top: 1rem;">
+              <span>Confirm Appointment Booking</span>
+              <i data-lucide="check"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="glass-modal" style="max-width: 500px; text-align: center;">
+      <button class="modal-close" id="booking-modal-close"><i data-lucide="x"></i></button>
+      <div class="success-icon"><i data-lucide="check-circle-2" style="width: 36px; height: 36px;"></i></div>
+      <h3 style="font-size: 1.8rem; margin-bottom: 0.75rem; color: var(--accent-gold-light);">Appointment Reserved!</h3>
+      <p id="booking-confirm-msg" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;"></p>
+      <button class="btn btn-primary btn-full" onclick="document.getElementById('booking-modal').classList.remove('active')">
+        <span>Return to Site</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1.25rem;">
+            <div class="logo-mark"><span class="mark-initials">AS</span></div>
+            <div class="brand-text-wrapper">
+              <span class="brand-text">AS <span class="brand-sub">HEALTH & WELLNESS</span></span>
+              <span class="brand-tagline">HIJAMA • CUPPING • PHYSIO • HOMEOPATHY</span>
+            </div>
+          </div>
+          <p style="font-size: 0.92rem;">Lahore's premier integrative sanctuary combining certified Sunnah Hijama, clinical spinal physiotherapy, and constitutional homeopathy under expert medical supervision.</p>
+        </div>
+        <div>
+          <h4 style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 1rem;">Navigation</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem;">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sunnah-hijama.html">Sunnah Hijama</a></li>
+            <li><a href="physiotherapy.html">Physiotherapy</a></li>
+            <li><a href="homeopathy.html">Homeopathy</a></li>
+            <li><a href="packages-reviews.html">Packages & Reviews</a></li>
+            <li><a href="branches-contact.html">Branches & Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 1rem;">Lahore Branches</h4>
+          <p style="font-size: 0.88rem; margin-bottom: 0.5rem;"><strong>Gulberg III:</strong> Main Blvd, Block C2</p>
+          <p style="font-size: 0.88rem; margin-bottom: 0.5rem;"><strong>DHA Phase 5:</strong> CCA Block, Sector J</p>
+          <p style="font-size: 0.88rem;"><strong>Hours:</strong> Mon–Sat: 10:00 AM – 9:00 PM</p>
+        </div>
+        <div>
+          <h4 style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 1rem;">Direct Booking</h4>
+          <a href="https://wa.me/923001234567" target="_blank" class="btn btn-whatsapp btn-full" style="margin-bottom: 1rem;">
+            <i data-lucide="message-square"></i> WhatsApp Helpline
+          </a>
+          <a href="#booking" class="btn btn-primary btn-full">
+            <i data-lucide="calendar"></i> Book Online
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AS Health & Wellness Centre Lahore. All rights reserved. Directed by Dr. Abrar (DPT, DHMS).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
